@@ -1,4 +1,4 @@
-# Type-ex
+## Introduction
 Type-ex it's a library to make easy application errors classification. 
 
 ## Motivation
