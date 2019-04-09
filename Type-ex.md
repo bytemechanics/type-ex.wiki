@@ -24,7 +24,7 @@ dependencies {
 ```Java
 package mypackage;
 import org.bytemechanics.typeex.impl.TypifiedException;
-public enum MyExceptionType implements ExceptionType{
+public enum MyExceptionType implements ExceptionType<TypifiedException>{
 	EXCEPTION_TYPE_NO_PARAMETERIZED("This message has no substitution parameters"),
 	EXCEPTION_TYPE_PARAMETERIZED("This message has two {} substitution parameters {}"),
 	;	
